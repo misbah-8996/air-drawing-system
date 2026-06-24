@@ -8,7 +8,7 @@ Gestures:
   - Index + Middle fingers (✌️)  : Selection / hover mode (pick colors)
   - All five fingers (✋)         : Eraser mode
 
-Press 'Q' to quit.
+Press 'X' to quit.
 """
 
 import cv2
@@ -281,7 +281,7 @@ def main():
 
 
 
-            if cv2.waitKey(1) & 0xFF == ord('x'):
+            if cv2.waitKey(1) & 0xFF == ord('X'):
                 break
 
     cap.release()
